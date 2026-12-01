@@ -1,6 +1,19 @@
 {
- "updated": "2026-11-30T08:53:57.281Z",
+ "updated": "2026-12-01T16:31:45.965Z",
  "items": [
+  {
+   "id": "d1qpqmh",
+   "title": "Everything released in November 2026 for Azure Developer CLI",
+   "url": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/",
+   "source": "Microsoft Azure Architecture",
+   "date": "2026-12-01",
+   "summary": "The November recap for the Azure Developer CLI (`azd`) . The Microsoft Foundry extension is generally available, and a new Azure Logic Apps Standard extension (preview) packages Logic Apps projects. Extension authors can use infrastructure layers and stable deployment-hook messages. `azd update` adds support for…",
+   "topics": [
+    "azure"
+   ],
+   "score": 4,
+   "added": "2026-12-01"
+  },
   {
    "id": "d1figc49",
    "title": "Introducing DocumentExtractionClient (preview): Extract documents in .NET",

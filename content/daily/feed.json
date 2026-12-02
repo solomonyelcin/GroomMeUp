@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-01T16:31:45.965Z",
+ "updated": "2026-12-02T21:56:39.842Z",
  "items": [
+  {
+   "id": "d10uqqq6",
+   "title": "Azure SDK Release (November 2026)",
+   "url": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/",
+   "source": "Microsoft Azure Architecture",
+   "date": "2026-12-01",
+   "summary": "November's Azure SDK highlights include AKS identity binding, workload identity improvements, and new voice and hosted agent capabilities in AI Projects. The post Azure SDK Release (November 2026) appeared first on Azure SDK Blog .",
+   "topics": [
+    "azure",
+    "security"
+   ],
+   "score": 6,
+   "added": "2026-12-02"
+  },
+  {
+   "id": "d1tqs7nu",
+   "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+   "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
+   "source": ".NET Blog",
+   "date": "2026-12-01",
+   "summary": "Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model. The post Build a .NET decision agent with Microsoft Agent Framework and Foundry appeared first on .NET Blog .",
+   "topics": [
+    "dotnet"
+   ],
+   "score": 5,
+   "added": "2026-12-02"
+  },
+  {
+   "id": "dayvcuf",
+   "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+   "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+   "source": "Azure Blog",
+   "date": "2026-12-02",
+   "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog .",
+   "topics": [
+    "azure"
+   ],
+   "score": 4,
+   "added": "2026-12-02"
+  },
   {
    "id": "d1qpqmh",
    "title": "Everything released in November 2026 for Azure Developer CLI",

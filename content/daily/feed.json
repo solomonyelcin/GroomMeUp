@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:56:39.842Z",
+ "updated": "2026-12-04T01:23:25.880Z",
  "items": [
   {
    "id": "d10uqqq6",
@@ -239,20 +239,6 @@
    "added": "2026-11-13"
   },
   {
-   "id": "d1f6ubgv",
-   "title": "Designing for sovereign AI: A shared foundation from edge to cloud",
-   "url": "https://azure.microsoft.com/en-us/blog/designing-for-sovereign-ai-a-shared-foundation-from-edge-to-cloud/",
-   "source": "Azure Blog",
-   "date": "2026-10-19",
-   "summary": "A flexible sovereign architecture allows organizations to place each workload in the right environment, apply the controls it requires, and maintain consistency. The post Designing for sovereign AI: A shared foundation from edge to cloud appeared first on Microsoft Azure Blog .",
-   "topics": [
-    "azure",
-    "architecture"
-   ],
-   "score": 3,
-   "added": "2026-11-13"
-  },
-  {
    "id": "dok9hh2",
    "title": "Modernize your .NET apps for Windows Arm64 with GitHub Copilot",
    "url": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
@@ -298,19 +284,6 @@
    "source": ".NET Blog",
    "date": "2026-11-03",
    "summary": ".NET Conf is one week away! Join us November 10-13 for the launch of .NET 11, two days of Microsoft sessions, and two days of Community Days. The post Get Ready for .NET Conf 2026! appeared first on .NET Blog .",
-   "topics": [
-    "dotnet"
-   ],
-   "score": 5,
-   "added": "2026-11-12"
-  },
-  {
-   "id": "d175ukjt",
-   "title": "Get Your .NET MAUI App Ready for Xcode 27",
-   "url": "https://devblogs.microsoft.com/dotnet/migrate-dotnet-maui-apps-uikit-scene-lifecycle/",
-   "source": ".NET Blog",
-   "date": "2026-10-19",
-   "summary": "Use an agent skill to prepare your existing .NET MAUI app for Xcode 27, with the scene lifecycle changes and manual migration steps explained. The post Get Your .NET MAUI App Ready for Xcode 27 appeared first on .NET Blog .",
    "topics": [
     "dotnet"
    ],
@@ -391,19 +364,6 @@
    "source": ".NET Blog",
    "date": "2026-11-10",
    "summary": ".NET 11 is here with C# 15, faster developer tools, runtime and library improvements, and new capabilities for web, mobile, desktop, and AI apps. The post Announcing .NET 11 appeared first on .NET Blog .",
-   "topics": [
-    "dotnet"
-   ],
-   "score": 6,
-   "added": "2026-11-11"
-  },
-  {
-   "id": "df25vpp",
-   "title": "An introduction to Compact Binary Object Representation (CBOR) in .NET",
-   "url": "https://andrewlock.net/an-introduction-to-compact-binary-object-notation-in-dotnet/",
-   "source": "Andrew Lock",
-   "date": "2026-10-20",
-   "summary": "In this post I introduce CBOR as a JSON alternative, and show how to use the System.Formats.Cbor NuGet package to read and write CBOR encoded data",
    "topics": [
     "dotnet"
    ],
@@ -514,20 +474,6 @@
    "topics": [
     "azure",
     "security"
-   ],
-   "score": 7,
-   "added": "2026-11-10"
-  },
-  {
-   "id": "dlubi3c",
-   "title": "Bring Your Own Model to the GitHub Copilot SDK with C#",
-   "url": "https://devblogs.microsoft.com/dotnet/bring-your-own-model-to-the-github-copilot-sdk-with-csharp/",
-   "source": ".NET Blog",
-   "date": "2026-10-19",
-   "summary": "The GitHub Copilot SDK gives your application an agent runtime. BYOK lets you keep that runtime while sending model requests to your own Microsoft Foundry or Azure OpenAI deployment. Here is the complete C# setup. The post Bring Your Own Model to the GitHub Copilot SDK with C# appeared first on .NET Blog .",
-   "topics": [
-    "dotnet",
-    "azure"
    ],
    "score": 7,
    "added": "2026-11-10"

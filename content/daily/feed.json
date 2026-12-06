@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-05T08:17:34.908Z",
+ "updated": "2026-12-06T08:01:36.604Z",
  "items": [
+  {
+   "id": "d1x4pb6t",
+   "title": "Fragments: December 5",
+   "url": "https://martinfowler.com/fragments/2026-12-05.html",
+   "source": "Martin Fowler",
+   "date": "2026-12-05",
+   "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from…",
+   "topics": [
+    "architecture"
+   ],
+   "score": 3,
+   "added": "2026-12-06"
+  },
   {
    "id": "d10uqqq6",
    "title": "Azure SDK Release (November 2026)",

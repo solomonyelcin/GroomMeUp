@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:01:36.604Z",
+ "updated": "2026-12-07T08:49:47.101Z",
  "items": [
   {
    "id": "d1x4pb6t",
@@ -540,20 +540,6 @@
    "summary": "Microsoft and Infragistics are collaborating on Blazor through free, open-source components, new .NET 11 analyzers, and developer tooling. The post Blazor Welcomes Open-Source Contributions from Infragistics appeared first on .NET Blog .",
    "topics": [
     "dotnet"
-   ],
-   "score": 6,
-   "added": "2026-11-10"
-  },
-  {
-   "id": "dhk9ml0",
-   "title": "From running edge-rendered Angular apps on Cloudflare Workers to crafting lifelike speech with…",
-   "url": "https://blog.angular.dev/from-running-edge-rendered-angular-apps-on-cloudflare-workers-to-crafting-lifelike-speech-with-67513b4b85e1?source=rss----447683c3d9a3---4",
-   "source": "Angular Blog",
-   "date": "2026-10-23",
-   "summary": "From running edge-rendered Angular apps on Cloudflare Workers to crafting lifelike speech with Gemini’s latest TTS models, the Angular ecosystem is charging ahead with incredible speed and flexibility. This week, community leaders have delivered tactical blueprints for monorepos, interview prep, state modeling, and…",
-   "topics": [
-    "angular",
-    "interview"
    ],
    "score": 6,
    "added": "2026-11-10"

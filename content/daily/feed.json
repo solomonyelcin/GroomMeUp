@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-07T08:49:47.101Z",
+ "updated": "2026-12-08T11:10:52.602Z",
  "items": [
+  {
+   "id": "d8fhro",
+   "title": "Add semantic search to Jellyfin with the .NET AI stack",
+   "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
+   "source": ".NET Blog",
+   "date": "2026-12-07",
+   "summary": "Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog .",
+   "topics": [
+    "dotnet"
+   ],
+   "score": 5,
+   "added": "2026-12-08"
+  },
   {
    "id": "d1x4pb6t",
    "title": "Fragments: December 5",

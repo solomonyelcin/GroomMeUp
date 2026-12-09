@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-08T11:10:52.602Z",
+ "updated": "2026-12-09T11:53:30.763Z",
  "items": [
+  {
+   "id": "d1p21wyl",
+   "title": ".NET 10.0.16",
+   "url": "https://github.com/dotnet/aspnetcore/releases/tag/v10.0.16",
+   "source": "ASP.NET Core releases",
+   "date": "2026-12-08",
+   "summary": "Release What's Changed [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro [bot] in #70038 [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro [bot] in #70082 [release/10.0] Update Microsoft.Identity.Web to 3.16.0 by @wtgodbe in #70104 [release/10.0] Source code updates from…",
+   "topics": [
+    "dotnet",
+    "security"
+   ],
+   "score": 6,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "ddthaht",
+   "title": ".NET and .NET Framework December 2026 servicing updates",
+   "url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+   "source": ".NET Blog",
+   "date": "2026-12-08",
+   "summary": "The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release notes, and download links for this month’s updates, along with resources for .NET Framework servicing. Note: .NET 8 and .NET 9 reached end of support on…",
+   "topics": [
+    "dotnet",
+    "security"
+   ],
+   "score": 6,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "djizjah",
+   "title": ".NET 10.0.16",
+   "url": "https://github.com/dotnet/efcore/releases/tag/v10.0.16",
+   "source": "EF Core releases",
+   "date": "2026-12-08",
+   "summary": "Release What's Changed [release/8.0] Update dependencies from dotnet/arcade by @dotnet-maestro [bot] in #39137 [release/8.0] Update branding to 8.0.33 by @dotnet-release-bot[bot] in #39185 [release/8.0]: Bump Grpc.AspNetCore from 2.83.0 to 2.84.0 by @dependabot [bot] in #39125 [release/8.0] Avoid artifact name…",
+   "topics": [
+    "dotnet"
+   ],
+   "score": 5,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "d5nq38m",
+   "title": "v11.0.1: Fix Identity instructional text contrast (#70433)",
+   "url": "https://github.com/dotnet/aspnetcore/releases/tag/v11.0.1",
+   "source": "ASP.NET Core releases",
+   "date": "2026-11-13",
+   "summary": "Backport of #70353 to release/11.0. Co-authored-by: Copilot App 223556219+Copilot@users.noreply.github.com",
+   "topics": [
+    "security"
+   ],
+   "score": 4,
+   "added": "2026-12-09"
+  },
   {
    "id": "d8fhro",
    "title": "Add semantic search to Jellyfin with the .NET AI stack",
@@ -461,20 +515,6 @@
    ],
    "score": 5,
    "added": "2026-11-11"
-  },
-  {
-   "id": "d133t8d7",
-   "title": ".NET October 2026 Out-of-Band Security Updates",
-   "url": "https://devblogs.microsoft.com/dotnet/dotnet-october-2026-oob-security-updates/",
-   "source": ".NET Blog",
-   "date": "2026-10-25",
-   "summary": "Out-of-band security updates for .NET address the Brotli decoder vulnerability and tarball ownership vulnerability. The post .NET October 2026 Out-of-Band Security Updates appeared first on .NET Blog .",
-   "topics": [
-    "dotnet",
-    "security"
-   ],
-   "score": 8,
-   "added": "2026-11-10"
   },
   {
    "id": "d14fawl0",

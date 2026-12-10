@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-09T11:53:30.763Z",
+ "updated": "2026-12-10T14:47:38.099Z",
  "items": [
+  {
+   "id": "d19mmo8h",
+   "title": "Serve open models with vLLM, .NET, and Aspire",
+   "url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+   "source": ".NET Blog",
+   "date": "2026-12-09",
+   "summary": "Learn what vLLM is, run open models in a .NET AI chat app with Aspire, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs. The post Serve open models with vLLM, .NET, and Aspire appeared first on .NET Blog .",
+   "topics": [
+    "dotnet",
+    "azure"
+   ],
+   "score": 6,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "dz9l6f3",
+   "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+   "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+   "source": "Azure Blog",
+   "date": "2026-12-09",
+   "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads. The post Azure Storage…",
+   "topics": [
+    "azure"
+   ],
+   "score": 4,
+   "added": "2026-12-10"
+  },
   {
    "id": "d1p21wyl",
    "title": ".NET 10.0.16",

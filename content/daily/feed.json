@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-10T14:47:38.099Z",
+ "updated": "2026-12-11T15:38:49.662Z",
  "items": [
+  {
+   "id": "dz35pka",
+   "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
+   "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
+   "source": "Angular Blog",
+   "date": "2026-12-11",
+   "summary": "As we close out an incredible year of innovation, the Angular community continues to deliver game-changing tutorials, open-source tools, and deep architectural insights. For our final roundup of the year, our global experts unpack everything from Angular 22’s major milestones - like stable Signal Forms and OnPush by…",
+   "topics": [
+    "angular"
+   ],
+   "score": 5,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "d1iw5bzl",
+   "title": "Anticipating complexity without overengineering your .NET applications",
+   "url": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/",
+   "source": "Visual Studio Blog",
+   "date": "2026-12-10",
+   "summary": "Imagine building a new .NET application that will manage core business operations for a small but growing company. The initial requirements are straightforward enough: manage customer records, generate invoices, and schedule appointments. A few releases later, employees need to filter and edit thousands of customer…",
+   "topics": [
+    "dotnet"
+   ],
+   "score": 4,
+   "added": "2026-12-11"
+  },
   {
    "id": "d19mmo8h",
    "title": "Serve open models with vLLM, .NET, and Aspire",
@@ -605,19 +631,6 @@
    "source": ".NET Blog",
    "date": "2026-10-29",
    "summary": "Microsoft and Syncfusion are collaborating on Blazor through a free, open-source component toolkit, framework contributions, and developer tooling. The post Blazor Welcomes Open-Source Contributions from Syncfusion appeared first on .NET Blog .",
-   "topics": [
-    "dotnet"
-   ],
-   "score": 6,
-   "added": "2026-11-10"
-  },
-  {
-   "id": "d1uslq31",
-   "title": "Blazor Welcomes Open-Source Contributions from Infragistics",
-   "url": "https://devblogs.microsoft.com/dotnet/blazor-welcomes-infragistics/",
-   "source": ".NET Blog",
-   "date": "2026-10-27",
-   "summary": "Microsoft and Infragistics are collaborating on Blazor through free, open-source components, new .NET 11 analyzers, and developer tooling. The post Blazor Welcomes Open-Source Contributions from Infragistics appeared first on .NET Blog .",
    "topics": [
     "dotnet"
    ],

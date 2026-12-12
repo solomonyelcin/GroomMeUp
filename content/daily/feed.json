@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:38:49.662Z",
+ "updated": "2026-12-12T15:00:48.937Z",
  "items": [
   {
    "id": "dz35pka",
@@ -576,20 +576,6 @@
    "source": "Azure Blog",
    "date": "2026-10-29",
    "summary": "Security, compliance, and operations teams can use this hardware-originated evidence for monitoring, compliance reporting, and forensic investigations. The post Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance appeared first on Microsoft Azure Blog .",
-   "topics": [
-    "azure",
-    "security"
-   ],
-   "score": 7,
-   "added": "2026-11-10"
-  },
-  {
-   "id": "d14bboao",
-   "title": "Azure SDK Release (October 2026)",
-   "url": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-october-2026/",
-   "source": "Microsoft Azure Architecture",
-   "date": "2026-10-28",
-   "summary": "October's Azure SDK highlights include Azure Core authentication updates, managed identity improvements for Python and Java, and the first stable Cosmos DB libraries for Rust. The post Azure SDK Release (October 2026) appeared first on Azure SDK Blog .",
    "topics": [
     "azure",
     "security"

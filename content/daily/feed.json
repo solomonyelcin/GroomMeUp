@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:00:48.937Z",
+ "updated": "2026-12-13T13:46:10.765Z",
  "items": [
   {
    "id": "dz35pka",
@@ -570,20 +570,6 @@
    "added": "2026-11-11"
   },
   {
-   "id": "d14fawl0",
-   "title": "Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance",
-   "url": "https://azure.microsoft.com/en-us/blog/azure-cloud-hsm-hardware-audit-logging-verifiable-audit-trails-for-security-and-compliance/",
-   "source": "Azure Blog",
-   "date": "2026-10-29",
-   "summary": "Security, compliance, and operations teams can use this hardware-originated evidence for monitoring, compliance reporting, and forensic investigations. The post Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance appeared first on Microsoft Azure Blog .",
-   "topics": [
-    "azure",
-    "security"
-   ],
-   "score": 7,
-   "added": "2026-11-10"
-  },
-  {
    "id": "dcolqwx",
    "title": "Core Vitals Optimization, SSR Deployments, and Signal-First Architecture ⚡",
    "url": "https://blog.angular.dev/core-vitals-optimization-ssr-deployments-and-signal-first-architecture-be82fd4a8c87?source=rss----447683c3d9a3---4",
@@ -604,19 +590,6 @@
    "source": ".NET Blog",
    "date": "2026-11-03",
    "summary": "Agent skills can be delivered in NuGet packages as a way to deliver up-to-date library documentation to models. The post Delivering Skills in NuGet packages appeared first on .NET Blog .",
-   "topics": [
-    "dotnet"
-   ],
-   "score": 6,
-   "added": "2026-11-10"
-  },
-  {
-   "id": "d1re17ji",
-   "title": "Blazor Welcomes Open-Source Contributions from Syncfusion",
-   "url": "https://devblogs.microsoft.com/dotnet/blazor-welcomes-syncfusion/",
-   "source": ".NET Blog",
-   "date": "2026-10-29",
-   "summary": "Microsoft and Syncfusion are collaborating on Blazor through a free, open-source component toolkit, framework contributions, and developer tooling. The post Blazor Welcomes Open-Source Contributions from Syncfusion appeared first on .NET Blog .",
    "topics": [
     "dotnet"
    ],

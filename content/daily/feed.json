@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-15T19:46:32.958Z",
+ "updated": "2026-12-16T11:53:40.092Z",
  "items": [
+  {
+   "id": "d1vx5frf",
+   "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+   "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+   "source": ".NET Blog",
+   "date": "2026-12-15",
+   "summary": "Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider. The post Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET appeared first on .NET Blog .",
+   "topics": [
+    "dotnet"
+   ],
+   "score": 5,
+   "added": "2026-12-16"
+  },
   {
    "id": "dz35pka",
    "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",

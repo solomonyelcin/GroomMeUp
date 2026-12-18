@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:26:26.895Z",
+ "updated": "2026-12-18T05:48:13.643Z",
  "items": [
   {
    "id": "d1vx5frf",
@@ -398,32 +398,6 @@
    "added": "2026-11-12"
   },
   {
-   "id": "d1j1heqn",
-   "title": "Go beyond the basics: Explore specialized Azure plugins for your AI agent",
-   "url": "https://devblogs.microsoft.com/azure-sdk/explore-specialized-azure-plugins-for-your-ai-agent/",
-   "source": "Microsoft Azure Architecture",
-   "date": "2026-11-03",
-   "summary": "Explore six specialized Azure plugins for AKS operations, cost management, Advisor recommendations, Kusto graph analysis, Azure Local, and Foundry IQ, with example prompts and installation commands. The post Go beyond the basics: Explore specialized Azure plugins for your AI agent appeared first on Azure SDK Blog .",
-   "topics": [
-    "azure"
-   ],
-   "score": 5,
-   "added": "2026-11-12"
-  },
-  {
-   "id": "dawnvsl",
-   "title": "Get Ready for .NET Conf 2026!",
-   "url": "https://devblogs.microsoft.com/dotnet/get-ready-for-dotnet-conf-2026/",
-   "source": ".NET Blog",
-   "date": "2026-11-03",
-   "summary": ".NET Conf is one week away! Join us November 10-13 for the launch of .NET 11, two days of Microsoft sessions, and two days of Community Days. The post Get Ready for .NET Conf 2026! appeared first on .NET Blog .",
-   "topics": [
-    "dotnet"
-   ],
-   "score": 5,
-   "added": "2026-11-12"
-  },
-  {
    "id": "dqi91wh",
    "title": ".NET 8.0.33",
    "url": "https://github.com/dotnet/efcore/releases/tag/v8.0.33",
@@ -579,19 +553,6 @@
    "topics": [
     "angular",
     "architecture"
-   ],
-   "score": 6,
-   "added": "2026-11-10"
-  },
-  {
-   "id": "d6g40h6",
-   "title": "Delivering Skills in NuGet packages",
-   "url": "https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/",
-   "source": ".NET Blog",
-   "date": "2026-11-03",
-   "summary": "Agent skills can be delivered in NuGet packages as a way to deliver up-to-date library documentation to models. The post Delivering Skills in NuGet packages appeared first on .NET Blog .",
-   "topics": [
-    "dotnet"
    ],
    "score": 6,
    "added": "2026-11-10"

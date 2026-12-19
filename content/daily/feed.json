@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-18T05:48:13.643Z",
+ "updated": "2026-12-19T05:39:12.450Z",
  "items": [
+  {
+   "id": "d1dobypl",
+   "title": "Strengthening security through modernization",
+   "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+   "source": "Azure Blog",
+   "date": "2026-12-18",
+   "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. The post Strengthening security through modernization appeared first on Microsoft Azure Blog .",
+   "topics": [
+    "azure",
+    "security"
+   ],
+   "score": 5,
+   "added": "2026-12-19"
+  },
   {
    "id": "d1vx5frf",
    "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
@@ -352,19 +366,6 @@
    "source": "Microsoft Azure Architecture",
    "date": "2026-11-05",
    "summary": "Set up, test, evaluate, and deploy hosted agents with the generally available Microsoft Foundry extension for Azure Developer CLI, keeping agent and deployment configuration alongside your code. The post Microsoft Foundry extension for Azure Developer CLI is generally available appeared first on Azure SDK Blog .",
-   "topics": [
-    "azure"
-   ],
-   "score": 4,
-   "added": "2026-11-13"
-  },
-  {
-   "id": "d17yjg0d",
-   "title": "Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads",
-   "url": "https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/",
-   "source": "Azure Blog",
-   "date": "2026-11-04",
-   "summary": "Azure Failure Prediction and Detection (AFPD) helps reduce interruptions by predicting hardware failures, moving eligible workloads, and notifying customers when action is needed. See what that means for SAP on Azure and other mission-critical workloads. The post Predicting and detecting failures: How Azure…",
    "topics": [
     "azure"
    ],

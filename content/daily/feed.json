@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:39:12.450Z",
+ "updated": "2026-12-20T05:31:30.975Z",
  "items": [
   {
    "id": "d1dobypl",
@@ -360,45 +360,6 @@
    "added": "2026-11-13"
   },
   {
-   "id": "d1e0nyuf",
-   "title": "Microsoft Foundry extension for Azure Developer CLI is generally available",
-   "url": "https://devblogs.microsoft.com/azure-sdk/microsoft-foundry-azure-developer-cli-ga/",
-   "source": "Microsoft Azure Architecture",
-   "date": "2026-11-05",
-   "summary": "Set up, test, evaluate, and deploy hosted agents with the generally available Microsoft Foundry extension for Azure Developer CLI, keeping agent and deployment configuration alongside your code. The post Microsoft Foundry extension for Azure Developer CLI is generally available appeared first on Azure SDK Blog .",
-   "topics": [
-    "azure"
-   ],
-   "score": 4,
-   "added": "2026-11-13"
-  },
-  {
-   "id": "dok9hh2",
-   "title": "Modernize your .NET apps for Windows Arm64 with GitHub Copilot",
-   "url": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
-   "source": ".NET Blog",
-   "date": "2026-11-05",
-   "summary": "Modernize your .NET apps for Windows Arm64 with the GitHub Copilot upgrade agent, from identifying migration blockers to planning and making code changes. The post Modernize your .NET apps for Windows Arm64 with GitHub Copilot appeared first on .NET Blog .",
-   "topics": [
-    "dotnet"
-   ],
-   "score": 5,
-   "added": "2026-11-12"
-  },
-  {
-   "id": "d1xnlp15",
-   "title": "Help Shape the Future of .NET: Take the 2026 .NET Developer Survey",
-   "url": "https://devblogs.microsoft.com/dotnet/dotnet-developer-survey-2026/",
-   "source": ".NET Blog",
-   "date": "2026-11-05",
-   "summary": "Take the 2026 .NET Developer Survey to share your experience, help identify common challenges, and guide future .NET investments. The survey takes about 15 minutes. The post Help Shape the Future of .NET: Take the 2026 .NET Developer Survey appeared first on .NET Blog .",
-   "topics": [
-    "dotnet"
-   ],
-   "score": 5,
-   "added": "2026-11-12"
-  },
-  {
    "id": "dqi91wh",
    "title": ".NET 8.0.33",
    "url": "https://github.com/dotnet/efcore/releases/tag/v8.0.33",
@@ -526,20 +487,6 @@
    "summary": "A recap of the latest servicing updates for .NET and .NET Framework for November 2026. The post .NET and .NET Framework November 2026 servicing updates appeared first on .NET Blog .",
    "topics": [
     "dotnet"
-   ],
-   "score": 5,
-   "added": "2026-11-11"
-  },
-  {
-   "id": "d1wiqetp",
-   "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
-   "url": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/",
-   "source": "Azure Blog",
-   "date": "2026-11-05",
-   "summary": "Discover how Microsoft is accelerating electronic design automation (EDA) workloads with Azure Cobalt 200 VMs. Explore early performance results demonstrating faster simulation, verification, and static timing analysis, along with the benefits of scalable cloud infrastructure for silicon design and development. The…",
-   "topics": [
-    "dotnet",
-    "azure"
    ],
    "score": 5,
    "added": "2026-11-11"

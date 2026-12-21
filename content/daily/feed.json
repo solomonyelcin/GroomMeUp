@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:31:30.975Z",
+ "updated": "2026-12-21T06:06:38.974Z",
  "items": [
   {
    "id": "d1dobypl",
@@ -490,20 +490,6 @@
    ],
    "score": 5,
    "added": "2026-11-11"
-  },
-  {
-   "id": "dcolqwx",
-   "title": "Core Vitals Optimization, SSR Deployments, and Signal-First Architecture ⚡",
-   "url": "https://blog.angular.dev/core-vitals-optimization-ssr-deployments-and-signal-first-architecture-be82fd4a8c87?source=rss----447683c3d9a3---4",
-   "source": "Angular Blog",
-   "date": "2026-11-06",
-   "summary": "The Angular community is firing on all cylinders! From shaving milliseconds off your Core Web Vitals to deploying server-side rendered apps in production, mastering professional form submissions, and architecting enterprise Nx monorepos, this week’s lineup is packed with practical engineering gems. Dive into these…",
-   "topics": [
-    "angular",
-    "architecture"
-   ],
-   "score": 6,
-   "added": "2026-11-10"
   }
  ]
 }

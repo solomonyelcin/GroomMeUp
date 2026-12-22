@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-21T06:06:38.974Z",
+ "updated": "2026-12-22T06:58:11.303Z",
  "items": [
+  {
+   "id": "dzquenv",
+   "title": "What’s new for AI in .NET 11",
+   "url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
+   "source": ".NET Blog",
+   "date": "2026-12-17",
+   "summary": "The .NET AI building blocks grew beyond chat in the .NET 11 release cycle. See what's new for models, decisions, documents, vector data, speech, tools, and MCP. The post What’s new for AI in .NET 11 appeared first on .NET Blog .",
+   "topics": [
+    "dotnet"
+   ],
+   "score": 5,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "drjzmn",
+   "title": "QR scanning, photo effects, and live filters in CameraView v9",
+   "url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
+   "source": ".NET Blog",
+   "date": "2026-12-21",
+   "summary": "Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog .",
+   "topics": [
+    "dotnet"
+   ],
+   "score": 3,
+   "added": "2026-12-22"
+  },
   {
    "id": "d1dobypl",
    "title": "Strengthening security through modernization",

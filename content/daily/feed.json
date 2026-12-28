@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:21:47.836Z",
+ "updated": "2026-12-28T07:16:15.100Z",
  "items": [
   {
    "id": "dzquenv",
@@ -146,19 +146,6 @@
     "dotnet"
    ],
    "score": 5,
-   "added": "2026-12-09"
-  },
-  {
-   "id": "d5nq38m",
-   "title": "v11.0.1: Fix Identity instructional text contrast (#70433)",
-   "url": "https://github.com/dotnet/aspnetcore/releases/tag/v11.0.1",
-   "source": "ASP.NET Core releases",
-   "date": "2026-11-13",
-   "summary": "Backport of #70353 to release/11.0. Co-authored-by: Copilot App 223556219+Copilot@users.noreply.github.com",
-   "topics": [
-    "security"
-   ],
-   "score": 4,
    "added": "2026-12-09"
   },
   {
